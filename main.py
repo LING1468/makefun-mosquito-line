@@ -12,3 +12,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line:
+# Names the time, the place in the room and the bite spot as the brief asks, in a restaurant-review voice: table for one, and you were delicious.
