@@ -1,6 +1,9 @@
 import os
 
-LINE = '3 a.m., your left ankle by the bed: table for one, and you were delicious.'
+# The mosquito that found you at 3 a.m.: one line, at most 100
+# characters, naming the time, the place in the room and the
+# bite spot, in a restaurant-review voice. 74 characters.
+LINE = "3 a.m., your left ankle by the bed: table for one, and you were delicious."
 
 
 def main():
@@ -12,6 +15,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-# Why this line:
-# Names the time, the place in the room and the bite spot as the brief asks, in a restaurant-review voice: table for one, and you were delicious.
